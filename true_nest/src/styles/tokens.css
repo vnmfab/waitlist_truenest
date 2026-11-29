@@ -1,0 +1,43 @@
+/* truenest design tokens: Mockup 1B "Midnight & Champagne" */
+:root {
+  /* Brand */
+  --navy: #0E1A30;            /* hero, footer, main buttons, Nest Pass */
+  --navy-raised: #16264A;     /* raised panels on navy */
+  --navy-line: #22325A;       /* hairlines on navy */
+  --navy-chip: #33456E;       /* chip borders on navy */
+  --navy-dash: #4A5C86;       /* dashed ticket lines */
+  --ivory: #F7F3EC;           /* page background */
+  --paper: #FFFDF8;           /* cards */
+  --gold: #C8A464;            /* primary action buttons */
+  --gold-on-navy: #D9BC82;    /* highlights on navy */
+  --bronze: #7A5A26;          /* eyebrows and links on light */
+
+  /* Text */
+  --ink: #2A3346;
+  --muted: #5B6478;
+  --muted-on-navy: #AEB8CC;
+  --soft-on-navy: #C4CCDB;
+
+  /* Lines and states */
+  --hairline: #E4DCCD;
+  --input-border: #D6CCBA;
+  --success: #2F6B4A;
+  --danger: #A23B26;
+  --strike: #B4442F;
+
+  /* WhatsApp (kept the same in every theme) */
+  --whatsapp: #25D366;
+  --whatsapp-ink: #FFFFFF;     /* white logo + label, like WhatsApp's own buttons */
+
+  /* Type */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Shape */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --pill: 999px;
+  --shadow-lift: 0 14px 30px rgba(14, 26, 48, 0.14);
+  --container: 1240px;
+}
